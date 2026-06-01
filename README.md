@@ -1,4 +1,4 @@
-# 🚀 Plano de Estudos: Front-End React + Next.js + TypeScript
+# 🚀 Plano de Estudos e Revisão: Front-End React + Next.js + TypeScript
 
 Bem-vindo ao seu plano de estudos acelerado! Este guia foi elaborado para consolidar sua transição de um desenvolvedor focado em layouts para um **desenvolvedor front-end completo**, utilizando as tecnologias mais requisitadas pelo mercado atual: **React**, **Next.js** e **TypeScript**.
 
